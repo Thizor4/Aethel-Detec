@@ -62,3 +62,5 @@ temp/
 tmp/
 backend/.env
 *.env
+.env
+*.env
