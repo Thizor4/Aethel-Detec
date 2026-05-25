@@ -60,3 +60,5 @@ desktop.ini
 *.temp
 temp/
 tmp/
+backend/.env
+*.env
