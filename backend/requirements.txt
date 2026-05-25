@@ -1,0 +1,95 @@
+# ============================================
+# DETEC CNPJ SaaS - REQUISITOS DO SISTEMA
+# Versão: 1.0.0
+# Atualizado em: 2026-01-19
+# ============================================
+
+# ===== WEB FRAMEWORK =====
+# FastAPI - Framework para criação da API
+fastapi==0.104.1
+# Uvicorn - Servidor ASGI para rodar a aplicação
+uvicorn[standard]==0.24.0
+# Loop e ferramentas de performance
+uvloop==0.19.0
+httptools==0.6.1
+
+# ===== BANCO DE DADOS =====
+# SQLAlchemy - ORM para interagir com o banco
+sqlalchemy==2.0.23
+# Driver PostgreSQL assíncrono (mais rápido)
+asyncpg==0.29.0
+# Driver PostgreSQL síncrono (fallback)
+psycopg2-binary==2.9.9
+
+# ===== CACHE E FILAS =====
+# Redis - Cache e message broker
+redis==5.0.1
+# Celery - Processamento assíncrono em fila
+celery==5.3.4
+
+# ===== SEGURANÇA =====
+# JWT - Tokens de autenticação
+python-jose[cryptography]==3.3.0
+# Bcrypt - Hash de senhas
+passlib[bcrypt]==1.7.4
+# Validação de email
+email-validator==2.1.0
+
+# ===== REQUISIÇÕES HTTP =====
+# Cliente HTTP assíncrono
+httpx==0.25.1
+# Cliente HTTP assíncrono avançado
+aiohttp==3.9.1
+
+# ===== PROCESSAMENTO DE DADOS =====
+# Manipulação de DataFrames
+pandas==2.1.3
+# Operações numéricas
+numpy==1.26.2
+# Leitura/escrita de Excel
+openpyxl==3.1.2
+
+# ===== ARQUIVOS E I/O =====
+# Manipulação assíncrona de arquivos
+aiofiles==23.2.1
+
+# ===== LIMITADORES =====
+# Rate limiting para API
+aiolimiter==1.1.0
+slowapi==0.1.9
+
+# ===== RETRY E RESILIÊNCIA =====
+# Retry automático em falhas
+tenacity==8.2.3
+
+# ===== SCRAPING E CAPTCHA =====
+# Web scraping
+beautifulsoup4==4.12.2
+# Parse de HTML/XML
+lxml==4.9.3
+# Automação de navegador (para captcha)
+selenium==4.15.2
+# Gerenciador de webdriver
+webdriver-manager==4.0.1
+# Geração de captcha (fallback)
+captcha==0.4
+pillow==10.1.0
+
+# ===== MONITORAMENTO =====
+# Métricas Prometheus
+prometheus-client==0.19.0
+
+# ===== LOGGING =====
+# Logging avançado
+loguru==0.7.2
+
+# ===== UTILIDADES =====
+# Variáveis de ambiente
+python-dotenv==1.0.0
+# Validação de dados
+pydantic==2.5.0
+pydantic-settings==2.1.0
+# Upload de arquivos
+python-multipart==0.0.6
+# Manipulação de datas
+python-dateutil==2.8.2
